@@ -17,8 +17,8 @@
 ### Links
 [Github](https://github.com/jjblues86)
 
-### Inline Code
-I am excited for this `<addr>` journey
+### Strike through
+~~I didn't mean to write this.~~
 
 ### Emoji
 :bowtie:
