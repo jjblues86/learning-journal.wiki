@@ -19,6 +19,32 @@ extensions available when you need them
 * Most computers come with an already built text editor software such as: 
 
 **notepad**
-
 **text edit**
+
+## Below are some text editors available that you can download and use:
+- Visual Studio Code
+- Webstorm
+- Intellij IDEA
+- Atom
+- Sublime Text
 -----------------------------------------------------
+
+# The Command Line(Terminal)
+
+What is a command line?
+- A command line, or terminal, is a text based interface to the system. 
+- You are able to enter commands by typing them on the keyboard and feedback will be given to you similarly as text.
+
+# Basic Navigation
+- **PWD(Print working directory)** lets you know what your present working directory is in the terminal
+- **ls** this command lets you know the list/lists of other folders/files etc that are available with a directory in your terminal
+- **cd** lets you enter into a folder/directory for access
+
+> Absolute path - Absolute paths specify a location (file or directory) in relation to the root directory. You can identify them easily as they always begin with a forward slash ( / )
+
+> Relative path - Relative paths specify a location (file or directory) in relation to where we currently are in the system. They will not begin with a slash.
+
+- file
+obtain information about what type of file a file or directory is.
+Everything is a file under Linux
+Even directories.
