@@ -18,8 +18,7 @@ extensions available when you need them
 
 * Most computers come with an already built text editor software such as: 
 
-**notepad**
-**text edit**
+*notepad*, *text edit*
 
 ## Below are some text editors available that you can download and use:
 - Visual Studio Code
