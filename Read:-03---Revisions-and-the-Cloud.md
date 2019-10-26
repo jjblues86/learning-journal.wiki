@@ -5,13 +5,13 @@
 - Through version control, one can revert a file or project to a previous version, track modifications and modifying individuals, and compare changes. 
 - By utilizing a Version Control System (VCS), mistakes with files can easily be rectified.
 
-1.Local Version Control
+1. Local Version Control
 * A Local VCS entails one database on your hard disk that stores changes to files.
 
-2.Centralized Version Control
+2. Centralized Version Control
 * This system entails a single server storing all changes and file versions, which can be accessed by various clients. 
 
-3.Distributed Version Control
+3. Distributed Version Control
 * DVCS allows clients to create mirrored repositories. These data backups can easily be placed on the server to replace any lost information.
 
 ## Git
