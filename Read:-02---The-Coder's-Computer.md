@@ -18,7 +18,7 @@ extensions available when you need them
 
 * Most computers come with an already built text editor software such as: 
 
-*notepad*, *text edit*
+**notepad**, **text edit**
 
 ## Below are some text editors available that you can download and use:
 - Visual Studio Code
@@ -44,6 +44,7 @@ What is a command line?
 > Relative path - Relative paths specify a location (file or directory) in relation to where we currently are in the system. They will not begin with a slash.
 
 - file
+
 obtain information about what type of file a file or directory is.
 Everything is a file under Linux
 Even directories.
