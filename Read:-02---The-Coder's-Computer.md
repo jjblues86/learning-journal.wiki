@@ -16,8 +16,7 @@ fatigue)
 4. the ability to choose from a healthy selection of
 extensions available when you need them
 
-* Most computers come with an already built text editor software such as: 
-
+ Most computers come with an already built text editor software such as: 
 **notepad**, **text edit**
 
 ## Below are some text editors available that you can download and use:
