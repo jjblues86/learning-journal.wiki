@@ -27,7 +27,7 @@ Once all the above bullet points have been identified it is now time to set up a
 - Doctypes are used to tell the browser which version of HTML is been used.
 - ID attribute is used to uniquely identify an element from other elements on the page.
 - Class attribute is used to identify several elements that are different from the other elements on the page.
-
+-------------------
 
 Grouping text and elements in a block can be done by using the **div** element to group a set of elements together in one block-level box.
 
