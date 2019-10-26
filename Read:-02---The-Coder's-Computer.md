@@ -8,7 +8,7 @@ your computer, or you access online through your web browser, that allows you to
 - Text editors come in different fashion and capabilities.
 - Every developer is different and might favor one text editor over another.
 
-* Some of the features to look out for in a text editor:
+## Some of the features to look out for in a text editor:
 1. code completion
 2. syntax highlighting
 3. a nice variety of themes (to reduce eye strain and
@@ -17,5 +17,8 @@ fatigue)
 extensions available when you need them
 
 * Most computers come with an already built text editor software such as: 
+
 **notepad**
+
 **text edit**
+-----------------------------------------------------
