@@ -43,6 +43,7 @@ What is a command line?
 
 > Relative path - Relative paths specify a location (file or directory) in relation to where we currently are in the system. They will not begin with a slash.
 
-## File- obtain information about what type of file a file or directory is.
-Everything is a file under Linux
+## File
+- obtain information about what type of file a file or directory is.
+- Everything is a file under Linux
 Even directories.
