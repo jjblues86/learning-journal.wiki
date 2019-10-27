@@ -4,7 +4,7 @@
 Below is an example of a javascript statement:
 
 ```
-var FirstName = 'Jerome';
+   var FirstName = 'Jerome';
    var LastName = 'Joof';
    var answer;
    
@@ -18,3 +18,6 @@ var FirstName = 'Jerome';
      answer = 'Please try again!';
 }
 ```
+
+- Variables in javascript is used to temporarily store data for later use.
+- Data Types are essential to javascript like many other programming languages. They are used to distinguish between numbers, strings, and true of false values known as Booleans.
