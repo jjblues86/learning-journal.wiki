@@ -2,7 +2,9 @@
 - Javascript is use to change how a web page behaves, adding interactivity.
 - Statement in Javascript are scripts which is a series of instructions a computer follow step-by-step.
 Below is an example of a javascript statement:
-```var FirstName = 'Jerome';
+
+```
+var FirstName = 'Jerome';
    var LastName = 'Joof';
    var answer;
    
