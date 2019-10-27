@@ -21,3 +21,5 @@ Below is an example of a javascript statement:
 
 - Variables in javascript is used to temporarily store data for later use.
 - Data Types are essential to javascript like many other programming languages. They are used to distinguish between numbers, strings, and true of false values known as Booleans.
+
+[basciJavascript Exercise](https://github.com/jjblues86/basicJavascript)
